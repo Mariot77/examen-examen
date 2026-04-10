@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.entête{
+    display: flex;
+    justify-content: space-around;
+    background-color:#e4d4c7;
+    background-color:;
+    align-items: center;
+}
+.Para{
+    font-size: 70%;
+}
+.image1{
+    gap: 100PX;
+}
+.lienvoloany{
+  height: 100px;
+  align-items: center;
+  display: flex;
+  justify-content: space-around;
+}
+
+.lien2 {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .lien2{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+    
+  }
+  .li :hover{
+    color: aqua;
+  }
+  .lien2 li{
+    position: relative;
+    list-style-type: none;
+    flex-direction: column;
+    gap: 100px;
+
+  }
+  .lien2 a{
+    text-decoration: none;
+    font-size: 14px;
+    padding-bottom: 5px;
+    color: black;
+    
+  }
+  .img{
+    margin-top: -10%;
+  }
+  .lebavata{
+    background-color:#e4d4c7;
+    display: flex;
+    justify-content: space-around;
+    height: 741PX;
+  }
+  .soratra{
+    margin-top: 10%;
+  }
+  .mena{
+    background-color: red;
+    height: 30px;
+    margin-top: 30px;
+  }
+  .famille{
+    margin-right: -250px;
+  }
+  .efatra{
+    display: flex;
+    justify-content: space-around;
+    background-color:rgb(247, 226, 229);
+    height: 500px;
+  }
+  .flera{
+    margin-left: -250px;
+  }
